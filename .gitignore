@@ -1,0 +1,12 @@
+# Ignore compiled Java class files
+bin/
+out/
+
+# Ignore downloaded JDBC libraries (the run script auto-downloads this)
+lib/
+
+# Ignore local configuration overrides
+.idea/
+.vscode/
+*.class
+*.log
